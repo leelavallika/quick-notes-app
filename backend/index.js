@@ -6,13 +6,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-let notes = [
-    {
-        id: 1,
-        title: "First Note",
-        content: "This is my first note"
-    }
-];
+let notes = [];
 
 app.get("/", (req, res) => {
     res.send("Backend server is running");
