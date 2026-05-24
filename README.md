@@ -6,7 +6,7 @@ https://quick-notes-app-seven.vercel.app/
 ---
 
 ## GitHub Repository
-https://github.com/Neeharika2002/quick-notes-app
+https://github.com/leelavallika/quick-notes-app
 
 ---
 
